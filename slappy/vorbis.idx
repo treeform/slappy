@@ -1,2 +1,3 @@
 nimTitle	vorbis	slappy/vorbis.html	module slappy/vorbis		0
-nim	loadVorbis	slappy/vorbis.html#loadVorbis,string	proc loadVorbis(filePath: string): WavFile		35
+nim	decodeVorbis	slappy/vorbis.html#decodeVorbis,string	proc decodeVorbis(data: string): WavFile		4
+nim	loadVorbis	slappy/vorbis.html#loadVorbis,string	proc loadVorbis(filePath: string): WavFile		31
