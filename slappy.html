@@ -68,7 +68,9 @@
     <summary><a class="reference reference-toplevel" href="#7" id="57">Types</a></summary>
     <ul class="simple simple-toc-section">
       <li><a class="reference" href="#Listener" title="Listener = object">Listener</a></li>
-<li><a class="reference" href="#Microphone" title="Microphone = ref object">Microphone</a></li>
+<li><a class="reference" href="#Microphone" title="Microphone = ref object
+  when false:
+  else:">Microphone</a></li>
 <li><a class="reference" href="#SlappyError" title="SlappyError = object of IOError">SlappyError</a></li>
 <li><a class="reference" href="#Sound" title="Sound = ref object">Sound</a></li>
 <li><a class="reference" href="#Source" title="Source = ref object">Source</a></li>
@@ -314,6 +316,10 @@
   <li><a class="reference" href="#readAll%2CMicrophone" title="readAll(mic: Microphone): seq[uint8]">readAll(mic: Microphone): seq[uint8]</a></li>
 
 </ul>
+<ul class="simple nested-toc-section">ready
+  <li><a class="reference" href="#ready%2CMicrophone" title="ready(mic: Microphone): bool">ready(mic: Microphone): bool</a></li>
+
+</ul>
 <ul class="simple nested-toc-section">rolloffFactor
   <li><a class="reference" href="#rolloffFactor%2CSource" title="rolloffFactor(source: Source): float32">rolloffFactor(source: Source): float32</a></li>
 
@@ -369,6 +375,10 @@
 <li><a class="reference" href="#stop%2CStreamingSource" title="stop(ss: StreamingSource)">stop(ss: StreamingSource)</a></li>
 
 </ul>
+<ul class="simple nested-toc-section">stopping
+  <li><a class="reference" href="#stopping%2CMicrophone" title="stopping(mic: Microphone): bool">stopping(mic: Microphone): bool</a></li>
+
+</ul>
 <ul class="simple nested-toc-section">toSound
   <li><a class="reference" href="#toSound%2CMicrophone%2Cseq%5Buint8%5D" title="toSound(mic: Microphone; data: seq[uint8]): Sound">toSound(mic: Microphone; data: seq[uint8]): Sound</a></li>
 
@@ -416,18 +426,20 @@
   <dd>
     
     
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L7" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L7" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L10" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L10" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
 <div id="Microphone">
-  <dt><pre><a href="#Microphone"><span class="Identifier">Microphone</span></a> <span class="Other">=</span> <span class="Keyword">ref</span> <span class="Keyword">object</span></pre></dt>
+  <dt><pre><a href="#Microphone"><span class="Identifier">Microphone</span></a> <span class="Other">=</span> <span class="Keyword">ref</span> <span class="Keyword">object</span>
+  <span class="Keyword">when</span> <span class="Identifier">false</span><span class="Other">:</span>
+  <span class="Keyword">else</span><span class="Other">:</span></pre></dt>
   <dd>
     
     
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L17" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L17" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L20" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L20" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -436,8 +448,8 @@
   <dd>
     
     
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L30" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L30" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L36" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L36" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -446,8 +458,8 @@
   <dd>
     
     
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L8" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L8" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L11" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L11" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -456,8 +468,8 @@
   <dd>
     
     
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L10" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L10" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L13" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L13" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -466,8 +478,8 @@
   <dd>
     
     A source that plays sequential PCM chunks via OpenAL buffer queuing.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L24" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L24" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L30" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L30" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -482,8 +494,8 @@
   <dd>
     
     
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L43" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L43" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L49" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L49" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -499,8 +511,8 @@
   <dd>
     
     Gets the bits per sample for capture.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L577" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L577" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L678" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L678" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -509,8 +521,8 @@
   <dd>
     
     Gets the bit rate or bits per sample, only 8bits and 16bits per sample supported.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L682" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L682" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L783" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L783" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -522,8 +534,8 @@
   <dd>
     
     Cancels a pending fade without changing gain or playback.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L130" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L130" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L136" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L136" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -535,8 +547,8 @@
   <dd>
     
     Gets the number of capture channels.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L573" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L573" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L674" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L674" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -545,8 +557,8 @@
   <dd>
     
     Gets number of channels, only 1 or 2 are supported. WARNING: 2 channel sounds can't be positioned in 3d.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L703" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L703" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L804" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L804" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -557,9 +569,9 @@
   <dt><pre><span class="Keyword">proc</span> <a href="#close%2CMicrophone"><span class="Identifier">close</span></a><span class="Other">(</span><span class="Identifier">mic</span><span class="Other">:</span> <a href="#Microphone"><span class="Identifier">Microphone</span></a><span class="Other">)</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><a href="#SlappyError"><span class="Identifier">SlappyError</span></a><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
   <dd>
     
-    Closes the capture device and releases resources.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L546" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L546" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    Releases capture resources, even with permission pending; idempotent.
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L617" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L617" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -568,8 +580,8 @@
   <dd>
     
     Releases a voice explicitly; repeated calls are harmless.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L169" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L169" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L175" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L175" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -578,8 +590,8 @@
   <dd>
     
     Stops playback and releases the OpenAL source.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L834" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L834" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L935" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L935" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -591,8 +603,8 @@
   <dd>
     
     Gets inner cone angle in degrees.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L258" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L258" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L264" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L264" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -605,8 +617,8 @@
   <dd>
     
     Inner angle of the sound cone, in degrees. Default is 360.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L254" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L254" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L260" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L260" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -618,8 +630,8 @@
   <dd>
     
     Gets outer cone angle in degrees.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L266" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L266" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L272" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L272" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -632,8 +644,8 @@
   <dd>
     
     Outer angle of the sound cone, in degrees. Default is 360.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L262" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L262" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L268" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L268" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -645,8 +657,8 @@
   <dd>
     
     Gets source gain outside the cone.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L250" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L250" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L256" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L256" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -659,8 +671,8 @@
   <dd>
     
     The gain when outside the oriented cone.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L246" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L246" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L252" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L252" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -674,8 +686,8 @@
   <dd>
     
     Fades out one live voice while starting a distinct replacement voice.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L382" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L382" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L388" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L388" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -687,8 +699,8 @@
   <dd>
     
     Gets duration of the sound in seconds.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L717" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L717" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L818" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L818" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -702,8 +714,8 @@
   <dd>
     
     Creates a one-shot voice and fades its gain up from zero.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L750" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L750" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L851" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L851" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -714,8 +726,8 @@
   <dd>
     
     Starts or restarts an existing source and fades its gain up from zero.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L369" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L369" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L375" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L375" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -729,8 +741,8 @@
   <dd>
     
     Fades a playing source's absolute gain; nonpositive duration is immediate.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L351" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L351" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L357" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L357" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -742,8 +754,8 @@
   <dd>
     
     Stops playback and discards all queued audio.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L820" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L820" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L921" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L921" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -755,8 +767,8 @@
   <dd>
     
     Returns the forward direction extracted from a matrix.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L54" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L54" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L60" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L60" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -768,8 +780,8 @@
   <dd>
     
     Gets the frequency or the samples per second rate.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L696" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L696" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L797" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L797" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -781,8 +793,8 @@
   <dd>
     
     Gets the capture frequency in Hz.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L569" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L569" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L670" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L670" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -794,8 +806,8 @@
   <dd>
     
     Get master gain.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L70" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L70" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L76" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L76" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -804,8 +816,8 @@
   <dd>
     
     Gets source gain.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L198" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L198" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L204" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L204" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -817,8 +829,8 @@
   <dd>
     
     Set Master gain. Value should be positive.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L66" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L66" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L72" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L72" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -827,8 +839,8 @@
   <dd>
     
     Sets source gain and cancels any pending fade.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L193" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L193" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L199" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L199" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -840,8 +852,8 @@
   <dd>
     
     Gets reference distance for attenuation.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L226" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L226" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L232" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L232" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -854,8 +866,8 @@
   <dd>
     
     The distance under which the volume for the source would normally drop by half (before being influenced by rolloff factor or maxDistance).
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L220" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L220" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L226" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L226" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -866,9 +878,9 @@
   <dt><pre><span class="Keyword">proc</span> <a href="#listCaptureDevices"><span class="Identifier">listCaptureDevices</span></a><span class="Other">(</span><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">seq</span><span class="Other">[</span><span class="Identifier">string</span><span class="Other">]</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
   <dd>
     
-    Returns a list of available audio capture device names.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L487" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L487" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    Returns native capture device names; browsers use their default input.
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L493" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L493" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -880,8 +892,8 @@
   <dd>
     
     Returns true when source looping is enabled.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L277" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L277" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L283" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L283" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -893,8 +905,8 @@
   <dd>
     
     Enables or disables looping for the source.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L270" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L270" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L276" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L276" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -906,8 +918,8 @@
   <dd>
     
     Get orientation of the main listener.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L110" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L110" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L116" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L116" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -916,8 +928,8 @@
   <dd>
     
     Gets source transform from position and orientation.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L327" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L327" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L333" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L333" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -929,8 +941,8 @@
   <dd>
     
     Set orientation of the main listener.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L94" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L94" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L100" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L100" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -939,8 +951,8 @@
   <dd>
     
     Set source position and cone direction from a matrix.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L311" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L311" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L317" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L317" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -952,8 +964,8 @@
   <dd>
     
     Gets max distance for attenuation.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L208" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L208" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L214" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L214" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -966,8 +978,8 @@
   <dd>
     
     Set the Inverse Clamped Distance Model to set the distance where there will no longer be any attenuation of the source.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L202" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L202" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L208" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L208" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -979,8 +991,8 @@
   <dd>
     
     Gets maximum source gain.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L242" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L242" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L248" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L248" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -992,8 +1004,8 @@
   <dd>
     
     The maximum gain for this source.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L238" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L238" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L244" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L244" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1005,8 +1017,8 @@
   <dd>
     
     Gets minimum source gain.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L234" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L234" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L240" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L240" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1018,8 +1030,8 @@
   <dd>
     
     The minimum gain for this source.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L230" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L230" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L236" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L236" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1033,9 +1045,9 @@
     <span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><a href="#SlappyError"><span class="Identifier">SlappyError</span></a><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
   <dd>
     
-    Opens an audio capture device for microphone input. Pass an empty deviceName for the default capture device.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L497" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L497" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    Opens capture; browser permission is asynchronous, so poll ready. Use an empty deviceName for the default input and a user gesture on web. bufferSize is the maximum number of interleaved sample frames retained.
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L515" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L515" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1047,8 +1059,8 @@
   <dd>
     
     Returns an empty sound handle.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L598" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L598" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L699" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L699" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1059,8 +1071,8 @@
   <dd>
     
     Loads a sound buffer from wav, slappy, or ogg files. Files must be loaded as mono to use spatial sound features (default: true).
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L650" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L650" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L751" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L751" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1071,8 +1083,8 @@
   <dd>
     
     Copies interleaved PCM into a sound buffer; stereo is not spatialized. Samples are unsigned 8-bit or signed 16-bit in native byte order.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L627" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L627" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L728" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L728" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1084,8 +1096,8 @@
   <dd>
     
     Allocates an empty reusable voice that survives stops and slappyTick.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L731" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L731" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L832" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L832" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1099,8 +1111,8 @@
   <dd>
     
     Creates a streaming audio source for sequential PCM playback. Call queueData to append PCM chunks, then pump to reclaim processed buffers.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L762" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L762" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L863" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L863" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1112,8 +1124,8 @@
   <dd>
     
     Gets source pitch.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L189" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L189" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L195" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L195" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1125,8 +1137,8 @@
   <dd>
     
     Sets source pitch.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L185" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L185" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L191" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L191" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1138,8 +1150,8 @@
   <dd>
     
     Plays the sound.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L744" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L744" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L845" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L845" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1148,8 +1160,8 @@
   <dd>
     
     Starts or restarts playback and cancels any pending fade.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L179" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L179" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L185" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L185" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1161,8 +1173,8 @@
   <dd>
     
     Get the playback position in seconds (offset).
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L287" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L287" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L293" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L293" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1174,8 +1186,8 @@
   <dd>
     
     Set playback position in seconds (offset).
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L283" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L283" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L289" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L289" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1187,8 +1199,8 @@
   <dd>
     
     Returns true when the source is currently playing.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L122" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L122" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L128" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L128" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1197,8 +1209,8 @@
   <dd>
     
     Returns true when the streaming source is currently playing.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L810" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L810" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L911" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L911" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1210,8 +1222,8 @@
   <dd>
     
     Returns the position extracted from a matrix.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L60" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L60" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L66" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L66" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1220,8 +1232,8 @@
   <dd>
     
     Get position of the main listener.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L78" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L78" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L84" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L84" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1230,8 +1242,8 @@
   <dd>
     
     Gets source position.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L295" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L295" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L301" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L301" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1243,8 +1255,8 @@
   <dd>
     
     Set position of the main listener.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L74" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L74" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L80" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L80" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1253,8 +1265,8 @@
   <dd>
     
     Set source position.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L291" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L291" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L297" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L297" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1266,8 +1278,8 @@
   <dd>
     
     Reclaims processed buffers to free resources. Call this periodically (e.g. each main loop iteration).
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L796" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L796" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L897" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L897" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1280,8 +1292,8 @@
   <dd>
     
     Queues a chunk of raw PCM data for sequential playback.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L775" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L775" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L876" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L876" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1293,8 +1305,8 @@
   <dd>
     
     Returns the number of PCM chunks still queued on the source. Call pump first so reclaimed buffers are not counted.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L791" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L791" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L892" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L892" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1302,13 +1314,13 @@
 </div>
 <div id="read-procs-all">
   <div id="read,Microphone,int">
-  <dt><pre><span class="Keyword">proc</span> <a href="#read%2CMicrophone%2Cint"><span class="Identifier">read</span></a><span class="Other">(</span><span class="Identifier">mic</span><span class="Other">:</span> <a href="#Microphone"><span class="Identifier">Microphone</span></a><span class="Other">;</span> <span class="Identifier">sampleCount</span><span class="Other">:</span> <span class="Identifier">int</span><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">seq</span><span class="Other">[</span><span class="Identifier">uint8</span><span class="Other">]</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span>
-    <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
+  <dt><pre><span class="Keyword">proc</span> <a href="#read%2CMicrophone%2Cint"><span class="Identifier">read</span></a><span class="Other">(</span><span class="Identifier">mic</span><span class="Other">:</span> <a href="#Microphone"><span class="Identifier">Microphone</span></a><span class="Other">;</span> <span class="Identifier">sampleCount</span><span class="Other">:</span> <span class="Identifier">int</span><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">seq</span><span class="Other">[</span><span class="Identifier">uint8</span><span class="Other">]</span> {.
+    <span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Identifier">SlappyError</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
   <dd>
     
-    Reads captured PCM samples as raw bytes.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L557" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L557" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    Reads complete PCM frames without discarding the unread remainder.
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L644" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L644" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1316,12 +1328,26 @@
 </div>
 <div id="readAll-procs-all">
   <div id="readAll,Microphone">
-  <dt><pre><span class="Keyword">proc</span> <a href="#readAll%2CMicrophone"><span class="Identifier">readAll</span></a><span class="Other">(</span><span class="Identifier">mic</span><span class="Other">:</span> <a href="#Microphone"><span class="Identifier">Microphone</span></a><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">seq</span><span class="Other">[</span><span class="Identifier">uint8</span><span class="Other">]</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
+  <dt><pre><span class="Keyword">proc</span> <a href="#readAll%2CMicrophone"><span class="Identifier">readAll</span></a><span class="Other">(</span><span class="Identifier">mic</span><span class="Other">:</span> <a href="#Microphone"><span class="Identifier">Microphone</span></a><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">seq</span><span class="Other">[</span><span class="Identifier">uint8</span><span class="Other">]</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Identifier">SlappyError</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span>
+    <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
   <dd>
     
     Reads all available captured samples as raw bytes.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L563" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L563" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L664" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L664" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+
+  </dd>
+</div>
+
+</div>
+<div id="ready-procs-all">
+  <div id="ready,Microphone">
+  <dt><pre><span class="Keyword">proc</span> <a href="#ready%2CMicrophone"><span class="Identifier">ready</span></a><span class="Other">(</span><span class="Identifier">mic</span><span class="Other">:</span> <a href="#Microphone"><span class="Identifier">Microphone</span></a><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">bool</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><a href="#SlappyError"><span class="Identifier">SlappyError</span></a><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
+  <dd>
+    
+    Returns false while browser permission is pending or after close. Raises SlappyError when browser permission or audio setup fails.
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L572" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L572" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1333,8 +1359,8 @@
   <dd>
     
     Gets source rolloff factor.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L216" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L216" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L222" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L222" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1347,8 +1373,8 @@
   <dd>
     
     Set rolloff rate for the source. Default is 1.0.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L212" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L212" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L218" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L218" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1360,8 +1386,8 @@
   <dd>
     
     Gets number of samples.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L711" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L711" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L812" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L812" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1369,12 +1395,13 @@
 </div>
 <div id="samplesAvailable-procs-all">
   <div id="samplesAvailable,Microphone">
-  <dt><pre><span class="Keyword">proc</span> <a href="#samplesAvailable%2CMicrophone"><span class="Identifier">samplesAvailable</span></a><span class="Other">(</span><span class="Identifier">mic</span><span class="Other">:</span> <a href="#Microphone"><span class="Identifier">Microphone</span></a><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">int</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
+  <dt><pre><span class="Keyword">proc</span> <a href="#samplesAvailable%2CMicrophone"><span class="Identifier">samplesAvailable</span></a><span class="Other">(</span><span class="Identifier">mic</span><span class="Other">:</span> <a href="#Microphone"><span class="Identifier">Microphone</span></a><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">int</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><a href="#SlappyError"><span class="Identifier">SlappyError</span></a><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span>
+    <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
   <dd>
     
-    Returns the number of captured samples available for reading.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L551" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L551" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    Returns queued sample frames, or zero while browser setup is pending.
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L631" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L631" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1386,8 +1413,8 @@
   <dd>
     
     Gets the size of the sound buffer in bytes.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L689" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L689" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L790" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L790" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1399,8 +1426,8 @@
   <dd>
     
     Releases playback sources and the context; repeated calls are harmless.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L428" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L428" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L434" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L434" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1412,8 +1439,8 @@
   <dd>
     
     Call this on start of your program.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L394" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L394" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L400" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L400" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1425,8 +1452,8 @@
   <dd>
     
     Advances fades by wall time and releases finished one-shot voices.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L477" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L477" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L483" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L483" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1436,8 +1463,8 @@
   <dd>
     
     Advances fades by an explicit delta and resets their wall-clock anchors.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L471" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L471" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L477" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L477" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1449,8 +1476,8 @@
   <dd>
     
     Returns the sound retained by this voice while it is attached.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L157" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L157" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L163" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L163" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1463,8 +1490,8 @@
   <dd>
     
     Stops a voice and attaches a preloaded sound; nil detaches its buffer.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L145" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L145" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L151" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L151" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1477,8 +1504,8 @@
   <dd>
     
     Creates a one-shot voice retained until playback ends or close is called.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L735" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L735" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L836" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L836" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1486,12 +1513,12 @@
 </div>
 <div id="start-procs-all">
   <div id="start,Microphone">
-  <dt><pre><span class="Keyword">proc</span> <a href="#start%2CMicrophone"><span class="Identifier">start</span></a><span class="Other">(</span><span class="Identifier">mic</span><span class="Other">:</span> <a href="#Microphone"><span class="Identifier">Microphone</span></a><span class="Other">)</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
+  <dt><pre><span class="Keyword">proc</span> <a href="#start%2CMicrophone"><span class="Identifier">start</span></a><span class="Other">(</span><span class="Identifier">mic</span><span class="Other">:</span> <a href="#Microphone"><span class="Identifier">Microphone</span></a><span class="Other">)</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><a href="#SlappyError"><span class="Identifier">SlappyError</span></a><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
   <dd>
     
-    Starts audio capture on the microphone.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L538" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L538" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    Starts capture, including after a pending browser permission grant.
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L585" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L585" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1499,12 +1526,12 @@
 </div>
 <div id="stop-procs-all">
   <div id="stop,Microphone">
-  <dt><pre><span class="Keyword">proc</span> <a href="#stop%2CMicrophone"><span class="Identifier">stop</span></a><span class="Other">(</span><span class="Identifier">mic</span><span class="Other">:</span> <a href="#Microphone"><span class="Identifier">Microphone</span></a><span class="Other">)</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
+  <dt><pre><span class="Keyword">proc</span> <a href="#stop%2CMicrophone"><span class="Identifier">stop</span></a><span class="Other">(</span><span class="Identifier">mic</span><span class="Other">:</span> <a href="#Microphone"><span class="Identifier">Microphone</span></a><span class="Other">)</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><a href="#SlappyError"><span class="Identifier">SlappyError</span></a><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
   <dd>
     
-    Stops audio capture on the microphone.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L542" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L542" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    Stops capture while preserving queued frames; close releases the input.
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L597" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L597" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1513,8 +1540,8 @@
   <dd>
     
     Stops source playback.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L135" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L135" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L141" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L141" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1523,8 +1550,22 @@
   <dd>
     
     Stops playback immediately.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L816" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L816" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L917" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L917" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+
+  </dd>
+</div>
+
+</div>
+<div id="stopping-procs-all">
+  <div id="stopping,Microphone">
+  <dt><pre><span class="Keyword">proc</span> <a href="#stopping%2CMicrophone"><span class="Identifier">stopping</span></a><span class="Other">(</span><span class="Identifier">mic</span><span class="Other">:</span> <a href="#Microphone"><span class="Identifier">Microphone</span></a><span class="Other">)</span><span class="Other">:</span> <span class="Identifier">bool</span> {.<span><span class="Other pragmadots">...</span></span><span class="pragmawrap"><span class="Identifier">raises</span><span class="Other">:</span> <span class="Other">[</span><a href="#SlappyError"><span class="Identifier">SlappyError</span></a><span class="Other">]</span><span class="Other">,</span> <span class="Identifier">tags</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span><span class="Other">,</span>
+                                       <span class="Identifier">forbids</span><span class="Other">:</span> <span class="Other">[</span><span class="Other">]</span></span>.}</pre></dt>
+  <dd>
+    
+    Returns true while a browser stop is still transferring captured frames. Yield until false before the final read and close; native stops are synchronous.
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L608" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L608" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1537,8 +1578,8 @@
   <dd>
     
     Creates a playable Sound from captured PCM data.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L581" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L581" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L682" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L682" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1550,8 +1591,8 @@
   <dd>
     
     Returns the up direction extracted from a matrix.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L48" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L48" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L54" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L54" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1563,8 +1604,8 @@
   <dd>
     
     Get velocity of the main listener.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L88" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L88" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L94" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L94" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1573,8 +1614,8 @@
   <dd>
     
     Gets source velocity.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L305" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L305" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L311" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L311" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1586,8 +1627,8 @@
   <dd>
     
     Set velocity of the main listener.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L84" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L84" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L90" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L90" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1596,8 +1637,8 @@
   <dd>
     
     Sets source velocity.
-    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L301" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
-<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L301" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
+    <a href="https://github.com/treeform/slappy/tree/master/src/slappy.nim#L307" class="link-seesrc" target="_blank">Source</a>&nbsp;&nbsp;
+<a href="https://github.com/treeform/slappy/edit/devel/src/slappy.nim#L307" class="link-seesrc" target="_blank" >Edit</a>&nbsp;&nbsp;
 
   </dd>
 </div>
@@ -1613,7 +1654,7 @@
       <div class="twelve-columns footer">
         <span class="nim-sprite"></span>
         <br>
-        <small style="color: var(--hint);">Made with Nim. Generated: 2026-12-24 04:18:06 UTC</small>
+        <small style="color: var(--hint);">Made with Nim. Generated: 2026-12-31 21:27:29 UTC</small>
       </div>
     </div>
   </div>
