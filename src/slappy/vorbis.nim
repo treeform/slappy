@@ -1,89 +1,33 @@
-{.compile: "vorbis.c".}
-
+import ogg
 import wav
 
-type
-  Vorbis = ptr object
-  VorbisInfo = object
-    sample_rate: cuint
-    channels: cint
-    setup_memory_required: cuint
-    setup_temp_memory_required: cuint
-    temp_memory_required: cuint
-    max_frame_size: cint
+proc decodeVorbis*(data: string): WavFile =
+  ## Decodes a whole Ogg Vorbis file held in memory to 16-bit PCM.
+  ## Raises ValueError when the data is damaged or has no audio.
+  try:
+    let decoder = newOgg(data)
+    defer: decoder.close()
+    let info = decoder.audioInfo
+    if info.channels == 0:
+      raise newException(ValueError, "The Ogg file has no Vorbis audio")
+    result.channels = info.channels
+    result.freq = info.sampleRate
+    result.bits = 16
+    var frame: MediaFrame
+    while decoder.readFrame(frame):
+      if frame.kind != Audio: continue
+      let samples = frame.audio.pcm16
+      if samples.len == 0: continue
+      let at = result.data.len
+      result.data.setLen(at + samples.len * sizeof(int16))
+      copyMem(addr result.data[at], unsafeAddr samples[0],
+        samples.len * sizeof(int16))
+  except OggError as error:
+    raise newException(ValueError, "Decoding Vorbis failed: " & error.msg)
+  if result.data.len == 0:
+    raise newException(ValueError, "The Ogg file has no audio samples")
+  result.size = result.data.len
 
-proc c_malloc(size: csize_t): pointer {.importc: "malloc",
-    header: "<stdlib.h>".}
-proc c_free(p: pointer) {.importc: "free", header: "<stdlib.h>".}
-
-proc stb_vorbis_open_memory(
-  data: pointer,
-  len: cint,
-  error: ptr cint,
-  alloc_buffer: pointer
-): Vorbis {.importc, noconv.}
-proc stb_vorbis_get_info(f: Vorbis): VorbisInfo {.importc, noconv.}
-proc stb_vorbis_stream_length_in_samples(f: Vorbis): cuint {.importc, noconv.}
-proc stb_vorbis_get_samples_short_interleaved(
-  f: Vorbis,
-  channels: cint,
-  buffer: pointer,
-  num_shorts: cint
-): cint {.importc, noconv.}
-proc stb_vorbis_close(f: Vorbis) {.importc, noconv.}
-
-proc loadVorbis*(
-  filePath: string,
-): WavFile =
+proc loadVorbis*(filePath: string): WavFile =
   ## Reads and decodes a whole ogg file.
-
-  # read the vorbis file
-  var data = readFile(filePath)
-
-  # get vorbis context
-  var vorbisCtx = stb_vorbis_open_memory(addr data[0], cint(data.len), nil, nil)
-  if vorbisCtx == nil:
-    raise newException(
-      ValueError,
-      "Decoding Vorbis file failed"
-    )
-
-  # get vorbis info
-  let vorbisInfo = stb_vorbis_get_info(vorbisCtx)
-  const bytesPerSample = 2
-  let channels = vorbisInfo.channels
-
-  # get num samples
-  let numSamples = stb_vorbis_stream_length_in_samples(vorbisCtx)
-  result.size = numSamples.int * channels.int * bytesPerSample.int
-
-  # allocate primary buffer
-  result.data = newSeq[uint8](result.size)
-
-  # decode whole file at once
-  let dataRead = stb_vorbis_get_samples_short_interleaved(
-    vorbisCtx,
-    vorbisInfo.channels,
-    addr result.data[0],
-    cint(numSamples * cuint(channels))
-  ) * channels * bytesPerSample
-
-  # make sure the decode was successful
-  if dataRead.int != result.size:
-    raise newException(
-      ValueError,
-      "Decoding Vorbis file failed, unable to read entire file"
-    )
-  elif dataRead == 0:
-    raise newException(
-      ValueError,
-      "Decoding Vorbis file failed"
-    )
-
-  # prepare the result
-  result.freq = int(vorbisInfo.sampleRate)
-  result.bits = bytesPerSample * 8
-  result.channels = vorbisInfo.channels
-
-  # close the reader context
-  stb_vorbis_close(vorbisCtx)
+  decodeVorbis(readFile(filePath))

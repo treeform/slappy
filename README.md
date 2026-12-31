@@ -20,7 +20,7 @@ Slappy provides the standard features of:
 
 Slappy also provides some extra features such as:
 * A much more nim-like api.
-* `.wav` and `.ogg` loading.
+* `.wav` and `.ogg` loading. Ogg Vorbis is decoded by [ogg](https://github.com/treeform/ogg), in Nim.
 * Sound priority. (in progress)
 * Max number of the same sound played. (in progress)
 * Fade in and fade out. (in progress)
